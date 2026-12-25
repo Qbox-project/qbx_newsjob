@@ -4,7 +4,7 @@
     "no_access": "Bu komutu kullanmaya yetkin yok."
   },
   "info": {
-    "weazle_overlay": "Weazel Overlay: [E]  \nFilm Overlay: [M]",
+    "weazle_overlay": "Weazel Görünümü: [E]  \nFilm Görünümü: [M]",
     "weazel_news_vehicles": "Weazel News Araçları",
     "close_menu": "⬅ Menüyü Kapat",
     "weazel_news_helicopters": "Weazel News Helikopterleri",
