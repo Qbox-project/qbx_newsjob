@@ -4,7 +4,7 @@
         "no_access": "Du hast keinen Zugriff auf diesen Befehl."
     },
     "info": {
-        "weazle_overlay": "Weazel Overlay: [E]  \nFilm Overlay: [M]",
+        "weazle_overlay": "Weazel-Overlay: [E]  \nFilm-Overlay: [M]",
         "weazel_news_vehicles": "Weazel News Fahrzeuge",
         "close_menu": "⬅ Menü schließen",
         "weazel_news_helicopters": "Weazel News Hubschrauber",
