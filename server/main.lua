@@ -63,7 +63,8 @@ lib.callback.register('qbx_newsjob:server:spawnVehicle', function(source, model)
     end
     if not netId or netId == 0 then return end
     if not veh or veh == 0 then return end
-    if exports.qbx_core:GetPlayer(source) ~= player then
+    local currentPlayer = exports.qbx_core:GetPlayer(source)
+    if not currentPlayer or currentPlayer.PlayerData.citizenid ~= player.PlayerData.citizenid then
         DeleteEntity(veh)
         return
     end
